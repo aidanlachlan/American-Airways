@@ -4,8 +4,12 @@ Kept free of side effects at import time so both the CLI (bot.py) and the
 Gradio demo (app.py) can use it.
 """
 
+import os
 import threading
 from functools import lru_cache
+
+# Chroma's usage telemetry is noise in a demo's logs; turn it off before import.
+os.environ.setdefault("ANONYMIZED_TELEMETRY", "False")
 
 import chromadb
 from openai import OpenAI

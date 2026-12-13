@@ -1,15 +1,3 @@
----
-title: American Airways FAQ (RAG demo)
-emoji: ✈️
-colorFrom: blue
-colorTo: indigo
-sdk: gradio
-sdk_version: 6.33.0
-python_version: "3.12"
-app_file: app.py
-pinned: false
----
-
 # American Airways FAQ: a RAG demo
 
 A customer-support bot that answers from a private FAQ instead of from what the model happens to remember. Built with [Gradio](https://www.gradio.app/), OpenAI embeddings, [Chroma](https://www.trychroma.com/) and `gpt-4o-mini`.
@@ -74,9 +62,14 @@ python bot.py          # or the CLI version
 
 ## Deployment (Hugging Face Spaces)
 
-1. Create a new Space, choose the **Gradio** SDK, and push this repo to it.
-2. Add `OPENAI_API_KEY` under **Settings → Variables and secrets** as a *secret*, so it stays server-side.
-3. Put the key in its own OpenAI project with a monthly spend limit, so a public demo can't run up a surprise bill.
+The Space is a small **Docker** Space that holds only [`space/Dockerfile`](space/Dockerfile) and [`space/README.md`](space/README.md). The Dockerfile clones this repo at build time, so the code lives here on GitHub and the Space just runs it.
+
+1. Create a new Space with the **Docker** SDK (blank template), public.
+2. Upload the two files from `space/` to the Space's root, with the README as `README.md`.
+3. Add `OPENAI_API_KEY` under **Settings → Variables and secrets** as a *secret*, so it stays server-side.
+4. Put the key in its own OpenAI project with a monthly spend limit, so a public demo can't run up a surprise bill.
+
+To ship a change, push to `main` here and use **Factory rebuild** on the Space. The Dockerfile re-clones whenever `main` moves.
 
 Cost guards: questions are capped at 300 characters, answers at 400 tokens and conversations at 20 messages, and the API allows 15 model-backed requests per visitor per minute. Request bodies are validated (history can only contain `user` and `assistant` turns). Each message makes one model call (plus one embeddings call); the no-retrieval comparison is a second model call, and only runs when someone clicks it.
 
