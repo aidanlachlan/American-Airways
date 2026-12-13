@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>American Airways: know before you go</title>
+  <meta name="description" content="American Airways is a fictional airline built as a portfolio demo of retrieval-augmented generation (RAG).">
+  <meta name="theme-color" content="#2238D4">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232238D4'/%3E%3Cpath d='M6 28 15 5h8l-7 23z' fill='%23FF5A64'/%3E%3Cpath d='M20 28 27 10h3l-7 18z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preload" href="/static/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="notice">
+    <div class="wrap">
+      <span>American Airways is a fictional airline. This site is a portfolio demo.</span>
+      <span class="notice-links"><a href="#/about">About this demo</a><a href="/gradio/">Gradio version</a></span>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="wrap mast">
+      <a class="logo" href="#/" aria-label="American Airways home">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 30 13 3h9L12 30z" fill="#FF5A64"/><path d="M18 30 27 8h4l-9 22z" fill="#fff"/></svg>
+        <span>American Airways</span>
+      </a>
+      <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main">
+        <a href="#/" data-page="home">Book</a>
+        <a href="#/fares" data-page="fares">Fares</a>
+        <a href="#/help" data-page="help">Help center</a>
+        <a href="#/how" data-page="how">How answers work</a>
+      </nav>
+      <button class="login" data-toast="Accounts aren't part of this demo.">Log in</button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ===================== HOME ===================== -->
+    <section class="page" id="page-home">
+      <div class="hero">
+        <svg class="clouds" viewBox="0 0 1280 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+          <defs>
+            <symbol id="cloud" viewBox="0 0 200 80"><circle cx="62" cy="48" r="26"/><circle cx="102" cy="34" r="32"/><circle cx="146" cy="47" r="25"/><rect x="34" y="46" width="138" height="28" rx="14"/></symbol>
+          </defs>
+          <g class="cloud c1"><use href="#cloud" x="40" y="96" width="270" height="108" opacity=".13"/></g>
+          <g class="cloud c2"><use href="#cloud" x="880" y="40" width="340" height="136" opacity=".15"/></g>
+          <g class="cloud c3"><use href="#cloud" x="560" y="330" width="230" height="92" opacity=".10"/></g>
+          <g class="cloud c4"><use href="#cloud" x="-30" y="470" width="320" height="128" opacity=".11"/></g>
+          <g class="cloud c5"><use href="#cloud" x="1010" y="420" width="290" height="116" opacity=".13"/></g>
+        </svg>
+        <div class="wrap hero-top">
+          <div class="hero-copy">
+            <h1>Know before<br>you go.</h1>
+            <p>Baggage, refunds, check-in: ask Amelia, then see exactly which policy she read.</p>
+            <div class="hero-actions">
+              <button class="btn btn-accent" data-ask="Can I bring a bicycle or a surfboard?">Ask Amelia</button>
+              <a class="btn btn-line" href="#/how">How answers work</a>
+            </div>
+          </div>
+          <div class="hero-plane">
+          <svg class="plane" viewBox="0 0 900 320" role="img" aria-labelledby="plane-title">
+            <title id="plane-title">An American Airways jet climbing after takeoff</title>
+            <defs>
+              <clipPath id="fuselage-clip"><path id="fuselage" d="M58 142 L128 134 C300 124 560 120 724 122 C800 124 846 148 864 178 C860 200 826 214 774 216 L236 216 C160 215 96 190 58 164 Z"/></clipPath>
+              <linearGradient id="trail" x1="1" x2="0" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+            </defs>
+            <rect x="0" y="236" width="480" height="4" rx="2" fill="url(#trail)"/>
+            <rect x="60" y="250" width="420" height="3" rx="1.5" fill="url(#trail)" opacity=".7"/>
+            <!-- far-side stabilizer, partly hidden behind the fuselage -->
+            <path d="M210 188 L40 212 L62 224 L262 200 Z" fill="#c3cbf1" stroke="#a9b2e6" stroke-width="2" stroke-linejoin="round"/>
+            <!-- tail fin -->
+            <path d="M98 140 L64 30 L128 30 L246 132 Z" fill="#e11d2e"/>
+            <path d="M84 70 L104 70 L168 126 L146 126 Z" fill="#fff" opacity=".95"/>
+            <path d="M110 70 L122 70 L186 126 L174 126 Z" fill="#fff" opacity=".95"/>
+            <!-- near wing -->
+            <path d="M612 204 L352 288 L304 290 L440 214 Z" fill="#e6e9fb" stroke="#a9b2e6" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M304 290 L318 258 L330 258 L322 288 Z" fill="#e6e9fb" stroke="#a9b2e6" stroke-width="2" stroke-linejoin="round"/>
+            <!-- fuselage + livery -->
+            <use href="#fuselage" fill="#fff"/>
+            <g clip-path="url(#fuselage-clip)">
+              <rect x="0" y="199" width="900" height="30" fill="#d3d9f6"/>
+              <rect x="120" y="188" width="780" height="6" fill="#e11d2e"/>
+              <text x="252" y="158" font-size="25" fill="#2238d4" style="font-weight:800;font-stretch:125%;letter-spacing:.01em">AMERICAN AIRWAYS</text>
+              <g fill="#232a57"><rect x="264" y="171" width="11" height="15" rx="5.5"/><rect x="291" y="171" width="11" height="15" rx="5.5"/><rect x="318" y="171" width="11" height="15" rx="5.5"/><rect x="345" y="171" width="11" height="15" rx="5.5"/><rect x="372" y="171" width="11" height="15" rx="5.5"/><rect x="399" y="171" width="11" height="15" rx="5.5"/><rect x="426" y="171" width="11" height="15" rx="5.5"/><rect x="453" y="171" width="11" height="15" rx="5.5"/><rect x="480" y="171" width="11" height="15" rx="5.5"/><rect x="507" y="171" width="11" height="15" rx="5.5"/><rect x="534" y="171" width="11" height="15" rx="5.5"/><rect x="561" y="171" width="11" height="15" rx="5.5"/><rect x="588" y="171" width="11" height="15" rx="5.5"/><rect x="615" y="171" width="11" height="15" rx="5.5"/><rect x="642" y="171" width="11" height="15" rx="5.5"/><rect x="669" y="171" width="11" height="15" rx="5.5"/><rect x="696" y="171" width="11" height="15" rx="5.5"/></g>
+              <path d="M800 150 L832 152 L848 168 L808 166 Z" fill="#232a57"/>
+            </g>
+            <use href="#fuselage" fill="none" stroke="#b6bde8" stroke-width="2"/>
+            <rect x="742" y="144" width="17" height="46" rx="4" fill="none" stroke="#b6bde8" stroke-width="2"/>
+            <rect x="194" y="150" width="15" height="38" rx="4" fill="none" stroke="#b6bde8" stroke-width="2"/>
+            <!-- engine -->
+            <path d="M498 204 L548 204 L538 216 L510 216 Z" fill="#aab2e4"/>
+            <rect x="466" y="214" width="116" height="40" rx="20" fill="#f4f6ff" stroke="#a9b2e6" stroke-width="2"/>
+            <ellipse cx="578" cy="234" rx="9" ry="19" fill="#7882c4"/>
+            <rect x="480" y="230" width="84" height="4" rx="2" fill="#e11d2e"/>
+          </svg>
+          </div>
+        </div>
+
+        <div class="wrap">
+      <div class="board" role="region" aria-labelledby="board-title">
+        <div class="board-head">
+          <h2 id="board-title">Popular questions</h2>
+          <span>Select a row to ask Amelia</span>
+        </div>
+        <ul class="board-rows" id="quick"></ul>
+      </div>
+        </div>
+      </div>
+
+      <div class="wrap pass-wrap">
+        <form class="pass" id="booking" autocomplete="off">
+          <div class="pass-tabs" role="tablist" aria-label="Booking options">
+            <button type="button" role="tab" aria-selected="true" data-tab="book">Book a flight</button>
+            <button type="button" role="tab" aria-selected="false" data-tab="manage">Manage trips</button>
+            <button type="button" role="tab" aria-selected="false" data-tab="checkin">Check-in</button>
+          </div>
+
+          <div class="tab-panel" data-panel="book">
+            <div class="pass-main">
+              <div class="trip" role="radiogroup" aria-label="Trip type">
+                <label><input type="radio" name="trip" value="return" checked> Return</label>
+                <label><input type="radio" name="trip" value="oneway"> One way</label>
+              </div>
+              <div class="route-fields">
+                <label class="field"><span>From</span><input id="from" value="New York (JFK)"></label>
+                <button type="button" class="swap" id="swap" aria-label="Swap origin and destination">&#8644;</button>
+                <label class="field"><span>To</span><input id="to" value="Los Angeles (LAX)"></label>
+              </div>
+              <div class="date-fields">
+                <label class="field"><span>Depart</span><input id="depart"></label>
+                <label class="field" id="return-field"><span>Return</span><input id="return"></label>
+                <label class="field"><span>Passengers</span>
+                  <select id="pax"><option>1 adult</option><option>2 adults</option><option>2 adults, 1 child</option><option>1 adult, 1 infant</option></select></label>
+              </div>
+            </div>
+            <div class="pass-stub">
+              <button class="btn btn-accent search" type="submit">Search flights</button>
+              <p>Search is a demo. The assistant is real.</p>
+            </div>
+          </div>
+
+          <div class="tab-panel" data-panel="manage" hidden>
+            <div class="pass-main">
+              <div class="date-fields two">
+                <label class="field"><span>Confirmation code</span><input placeholder="e.g. AA4K2Z"></label>
+                <label class="field"><span>Last name</span><input placeholder="As shown on your reservation"></label>
+              </div>
+              <p class="hint">Want to know what you can change, and what it costs? <button type="button" class="link" data-ask="How do I change my reservation, and what does it cost?">Ask Amelia</button></p>
+            </div>
+            <div class="pass-stub"><button class="btn btn-accent search" type="submit">Find trip</button></div>
+          </div>
+
+          <div class="tab-panel" data-panel="checkin" hidden>
+            <div class="pass-main">
+              <div class="date-fields two">
+                <label class="field"><span>Confirmation code</span><input placeholder="e.g. AA4K2Z"></label>
+                <label class="field"><span>Last name</span><input placeholder="As shown on your reservation"></label>
+              </div>
+              <p class="hint">Not sure when check-in opens? <button type="button" class="link" data-ask="When does check-in open and close?">Ask Amelia</button></p>
+            </div>
+            <div class="pass-stub"><button class="btn btn-accent search" type="submit">Check in</button></div>
+          </div>
+        </form>
+      </div>
+
+      <div class="wrap block sources-intro">
+        <div class="sources-copy">
+          <h2>Every answer shows its sources</h2>
+          <p>Amelia reads our FAQ before she replies. Under each answer, <b>How I answered</b> lists the entries she used, how closely each one matched your question, and the exact prompt she was given.</p>
+          <a class="link-more" href="#/how">See how it works</a>
+        </div>
+        <figure class="tag sample" aria-label="Example of a source tag">
+          <div class="tag-top"><span class="rank">Source 1</span><span class="score"><b>0.86</b> match</span></div>
+          <div class="bar"><i style="width:86%"></i></div>
+          <div class="q">Can I bring sports equipment?</div>
+          <div class="a">Sports equipment that may not reasonably fit in your luggage can be checked as oversized baggage for a $45 handling fee&hellip;</div>
+          <figcaption>Example. The score here is illustrative.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== FARES ===================== -->
+    <section class="page" id="page-fares" hidden>
+      <div class="page-head"><div class="wrap">
+        <h1>Choose your fare</h1>
+        <p>The more flexibility you want, the more is included. Select a question mark to ask Amelia about any row.</p>
+      </div></div>
+      <div class="wrap block">
+        <div class="table-scroll"><table class="fares" id="fares"></table></div>
+        <p class="fine">Every fare includes one 15 lb carry-on bag plus a small personal item. Fees shown are for this demo.</p>
+      </div>
+    </section>
+
+    <!-- ===================== HELP ===================== -->
+    <section class="page" id="page-help" hidden>
+      <div class="page-head"><div class="wrap">
+        <h1>How can we help?</h1>
+        <form class="help-search" id="help-search">
+          <label class="sr-only" for="help-q">Ask a question</label>
+          <input id="help-q" maxlength="300" placeholder="Ask anything, like “Can I take my dog on board?”">
+          <button class="btn btn-accent" type="submit">Ask Amelia</button>
+        </form>
+      </div></div>
+      <div class="wrap block">
+        <div class="directory" id="topic-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="page" id="page-about" hidden>
+      <div class="page-head"><div class="wrap">
+        <h1>About this demo</h1>
+        <p>American Airways is a made-up airline. The site exists to show an assistant that answers from a filtered knowledge base working end to end.</p>
+      </div></div>
+      <div class="wrap block about-grid">
+        <div class="about-copy">
+          <h2 class="h-section">What this project is</h2>
+          <p>A portfolio project that demonstrates retrieval-augmented generation (RAG). Amelia, the virtual assistant, answers questions about baggage, refunds, changes, check-in, pets and sports gear. Before she replies, the app searches a small FAQ for the entries closest to your question and gives only those to the model.</p>
+          <p>That's the whole idea, and the site is built to make it visible. Under every reply, <b>How I answered</b> shows which FAQ entries were retrieved, how closely each one matched, and the exact prompt the model received. <b>Compare without retrieval</b> asks the same model the same question with no FAQ, so you can see what it makes up without one.</p>
+          <p class="about-actions">
+            <a class="btn btn-accent" href="https://github.com/aidanlachlan/American-Airways" target="_blank" rel="noopener">View the code on GitHub</a>
+            <button class="btn btn-line-dark" type="button" data-ask="What can you help me with?">Try the assistant</button>
+          </p>
+        </div>
+        <aside class="about-stack" aria-labelledby="stack-h">
+          <h2 id="stack-h" class="h-section">How it's built</h2>
+          <dl class="spec">
+            <div><dt>Embeddings</dt><dd><code>text-embedding-3-small</code></dd></div>
+            <div><dt>Vector index</dt><dd>Chroma, in memory, cosine similarity</dd></div>
+            <div><dt>Answers</dt><dd><code>gpt-4o-mini</code>, told to use only the retrieved entries</dd></div>
+            <div><dt>Knowledge base</dt><dd>16 FAQ entries, listed on <a href="#/how">How answers work</a></dd></div>
+            <div><dt>Server</dt><dd>FastAPI, with this site in plain HTML, CSS and JS</dd></div>
+            <div><dt>Second interface</dt><dd>The same pipeline in <a href="/gradio/">Gradio</a></dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== HOW IT WORKS ===================== -->
+    <section class="page" id="page-how" hidden>
+      <div class="page-head"><div class="wrap">
+        <h1>How answers work</h1>
+        <p>Amelia doesn't answer from memory. She looks up our FAQ first. This is retrieval-augmented generation, or RAG.</p>
+      </div></div>
+      <div class="wrap block">
+        <ol class="route">
+          <li><span class="stop">1</span><h2>Retrieve</h2>
+            <p>Your question becomes an embedding (<code>text-embedding-3-small</code>) and is compared with every FAQ entry in a Chroma vector index. The closest by cosine similarity come back.</p></li>
+          <li><span class="stop">2</span><h2>Augment</h2>
+            <p>Those entries go into the model's prompt with one rule: answer <em>only</em> from them, and say so when the answer isn't there.</p></li>
+          <li><span class="stop">3</span><h2>Generate</h2>
+            <p><code>gpt-4o-mini</code> writes the reply from that context, so it reflects our real policies instead of a confident guess.</p></li>
+        </ol>
+        <p class="note">Open the chat and expand <b>How I answered</b> under any reply to see the entries it retrieved, their match scores and the exact prompt. Use <b>Compare without retrieval</b> to watch the same model guess.</p>
+      </div>
+      <div class="wrap block">
+        <h2 class="h-section">The knowledge base</h2>
+        <p class="lede">Everything Amelia can draw on. Nothing else is in the index.</p>
+        <div class="kb" id="kb"><p class="muted">Loading&hellip;</p></div>
+      </div>
+      <div class="wrap block">
+        <h2 class="h-section">Good to know</h2>
+        <ul class="notes">
+          <li><b>Vague questions get a best guess or a clarifying question.</b> Retrieval searches with your message exactly as you wrote it. If it's ambiguous, like &ldquo;what about Flex?&rdquo;, Amelia either says what she assumed or asks what you mean.</li>
+          <li><b>Dense retrieval only.</b> There's no keyword search or reranking. That's fine for a small knowledge base, and the next step for a bigger one.</li>
+          <li><b>No automated evaluation yet.</b> Retrieval quality is judged by eye from the match scores.</li>
+        </ul>
+        <p class="muted">Prefer the original interface? <a href="/gradio/">Open the Gradio version</a> or <a href="https://github.com/aidanlachlan/American-Airways" target="_blank" rel="noopener">read the source on GitHub</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>American Airways is a fictional airline made for a portfolio demo.</span>
+      <span><a href="#/about">About this demo</a> <a href="/gradio/">Gradio version</a> <a href="https://github.com/aidanlachlan/American-Airways" target="_blank" rel="noopener">GitHub</a></span>
+    </div>
+  </footer>
+
+  <!-- ===================== CHAT WIDGET ===================== -->
+  <button class="chat-launch" id="chat-launch" aria-haspopup="dialog" aria-controls="chat">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" fill="currentColor"/></svg>
+    Ask Amelia
+  </button>
+
+  <section class="chat" id="chat" role="dialog" aria-label="Chat with Amelia, the virtual assistant" hidden>
+    <header class="chat-head">
+      <div class="avatar" aria-hidden="true">A</div>
+      <div class="who"><b>Amelia</b><span>Virtual assistant</span></div>
+      <label class="switch" title="Show which FAQ entries each answer used">
+        <input type="checkbox" id="show-how" checked>
+        <span>Show sources</span>
+      </label>
+      <button class="icon" id="chat-new" aria-label="Start a new chat" title="New chat">&#8635;</button>
+      <button class="icon" id="chat-close" aria-label="Close chat">&times;</button>
+    </header>
+    <div class="chat-body" id="chat-body" aria-live="polite"></div>
+    <div class="chat-chips" id="chat-chips"></div>
+    <form class="chat-form" id="chat-form" autocomplete="off">
+      <label class="sr-only" for="chat-input">Your question</label>
+      <input id="chat-input" maxlength="300" placeholder="Ask about baggage, refunds, check-in&hellip;">
+      <button class="btn btn-accent" id="chat-send" type="submit">Send</button>
+    </form>
+  </section>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

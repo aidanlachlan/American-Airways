@@ -1,89 +1,87 @@
-# American Airways FAQ - the private data our bot answers from.
+# American Airways FAQ — the private data our bot answers from.
 # Each entry covers exactly one topic.
 
 FAQ_ENTRIES = [
-    """Q: How much cabin baggage can I bring?
-A: Each passenger can bring one cabin bag up to 7kg, plus one small personal
-item such as a handbag or laptop bag. Cabin bags must fit in the overhead
-locker (max 56cm x 36cm x 23cm).""",
+    """Q: How much carry-on baggage can I bring?
+A: Each passenger can bring one carry-on bag up to 15 lb, plus one small personal
+item such as a purse or laptop bag. Carry-on bags must fit in the overhead
+bin (max 22 x 14 x 9 inches).""",
 
     """Q: How much checked baggage is included in my fare?
 A: Saver fares include no checked baggage. Flex fares include one checked bag
-up to 23kg. Business fares include two checked bags up to 32kg each.
-Additional bags can be purchased during booking or at check-in.""",
+up to 50 lb. Business fares include two checked bags up to 70 lb each.
+Additional bags can be purchased when you book or at check-in.""",
 
     """Q: What happens if my bag is overweight?
-A: Checked bags over the limit incur an overweight fee of $25 per kilogram,
-up to a maximum bag weight of 32kg. Bags over 32kg cannot be accepted as
+A: Checked bags over the limit incur an overweight fee of $11 per pound,
+up to a maximum bag weight of 70 lb. Bags over 70 lb cannot be accepted as
 checked baggage and must be sent as freight.""",
 
     """Q: Can I get a refund if I cancel my flight?
 A: Saver fares are non-refundable but can be changed for a fee. Flex fares
-can be cancelled for a full refund up to 24 hours before departure. Business
+can be canceled for a full refund up to 24 hours before departure. Business
 fares are fully refundable at any time before departure.""",
 
     """Q: What happens if American Airways cancels my flight?
 A: If we cancel your flight, you can choose a full refund to your original
-payment method or free rebooking on the next available flight. If you are
-stranded overnight, we cover your hotel and meals up to $150 per night.""",
+payment method, or a free rebooking on the next available flight. Refunds
+are processed within 7 business days.""",
 
-    """Q: What happens if my flight is delayed?
-A: For delays over 3 hours, passengers receive a $20 meal voucher. For delays
-over 5 hours, you may cancel for a full refund regardless of fare type.
-Delay updates are sent by SMS and email to the contact on your booking.""",
+    """Q: How do I change my reservation?
+A: You can change your flight date or time through Manage Trips on our
+website or app. Saver fares incur a $79 change fee plus any fare difference.
+Flex and Business fares can be changed for free.""",
 
-    """Q: How much does it cost to change my flight?
-A: Saver fare changes cost $75 plus any fare difference. Flex fare changes
-are free, but you pay any fare difference. Business fare changes are free
-with no fare difference charged. Changes close 2 hours before departure.""",
+    """Q: When does check-in open and close?
+A: Online check-in opens 48 hours before departure. For domestic flights,
+check-in closes 45 minutes before departure. For international flights,
+check-in closes 90 minutes before departure.""",
 
-    """Q: When does online check-in open?
-A: Online check-in opens 24 hours before departure and closes 60 minutes
-before departure. You can check in on our website or the American Airways
-app and download your boarding pass or add it to your phone wallet.""",
-
-    """Q: How early should I arrive at the airport?
-A: Arrive at least 2 hours before domestic flights and 3 hours before
-international flights. Bag drop closes 45 minutes before domestic departures
-and 60 minutes before international departures.""",
-
-    """Q: Can I choose my seat?
-A: Standard seat selection costs $15 per flight on Saver fares and is free
-on Flex and Business fares. Exit row seats cost $40 and are only available
-to passengers aged 15 or older who can assist in an emergency.""",
+    """Q: When do boarding gates close?
+A: Boarding gates close 20 minutes before departure for domestic flights and
+30 minutes before departure for international flights. Passengers who arrive
+after the gate closes will not be able to board.""",
 
     """Q: Can I travel with my pet?
-A: Small cats and dogs up to 8kg including their carrier can travel in the
-cabin for $95 each way. The carrier must fit under the seat in front of you.
-Larger pets travel in the hold and must be booked 48 hours in advance.""",
+A: Small cats and dogs can travel in the aircraft cabin in an approved pet
+carrier on domestic flights, for a fee of $95 per flight. Larger animals
+travel in the temperature-controlled cargo hold. Service animals travel
+free of charge in the cabin.""",
 
-    """Q: Do infants need their own ticket?
-A: Children under 2 can travel on an adult's lap for 10% of the adult fare
-and receive one free checked bag up to 10kg. Children aged 2 and over must
-have their own seat and pay the child fare. One lap infant per adult.""",
+    """Q: What am I entitled to if my flight is delayed?
+A: For delays over 2 hours within our control, we provide a $15 meal voucher.
+For overnight delays within our control, we arrange a hotel and
+ground transportation. Delays caused by weather or air traffic control are outside our
+control, but we will rebook you on the next available flight for free.""",
 
-    """Q: Can my child fly alone?
-A: Children aged 5 to 11 can fly alone on direct domestic flights using our
-unaccompanied minor service for $100 each way. A staff member escorts them
-from check-in to arrival. Children under 5 cannot fly alone.""",
+    """Q: Can I select my seat in advance?
+A: Standard seat selection is free for Flex and Business fares. Saver fares
+can purchase seat selection from $8 for standard seats and from $25 for
+extra-legroom seats. Seats not selected in advance are assigned at check-in.""",
 
-    """Q: What if I need a wheelchair or special assistance?
-A: Wheelchair assistance and other special services are free. Please request
-them at least 48 hours before departure through Manage Booking or by calling
-our support line. Mobility aids travel free and do not count as baggage.""",
+    """Q: Do infants and children need their own ticket?
+A: Infants under 2 can travel on an adult's lap for 10% of the adult fare.
+Children 2 and over require their own seat and ticket. Unaccompanied minors
+aged 5 to 11 can travel using our supervision service for a $60 fee.""",
 
-    """Q: What should I do if my checked bag is lost or damaged?
-A: Report it at the baggage service desk before leaving the airport, or
-online within 24 hours of landing. Most delayed bags are delivered within
-48 hours. Compensation for lost bags is up to $1,500 per passenger.""",
+    """Q: What items are prohibited in carry-on baggage?
+A: Liquids over 3.4 oz, sharp objects, and lithium batteries over 160Wh are
+not permitted in carry-on baggage on international flights. Power banks must
+always travel in the cabin, never in checked baggage.""",
 
-    """Q: How does the SkyMiles Rewards program work?
-A: Membership is free. You earn 5 miles per dollar on Saver fares, 7 on Flex
-and 10 on Business. Miles can be redeemed for flights, upgrades and seat
-selection, and they expire after 18 months of account inactivity.""",
+    """Q: Can I bring sports equipment?
+A: Sports equipment that may not reasonably fit in your luggage can be
+checked as oversized baggage for a $45 handling fee, and counts toward your
+checked baggage allowance. Some oversized examples include but are not limited to surfboards, golf clubs, and bicycles.
+Bicycles must be boxed with pedals removed.""",
 
-    """Q: Is there Wi-Fi and food on board?
-A: Free messaging Wi-Fi is available on all flights, and full streaming Wi-Fi
-costs $8 per flight. Snacks and drinks can be purchased on Saver and Flex
-fares. Business fares include a complimentary meal and drinks.""",
+    """Q: How do I make a name change or fix a spelling mistake?
+A: Minor spelling corrections (up to 3 characters) are free through our
+support team. Full name changes are treated as a cancellation and rebooking,
+subject to your fare's cancellation rules.""",
+
+    """Q: What payment methods do you accept?
+A: We accept Visa, Mastercard, American Express, PayPal, and American Airways
+travel credit. Card payments incur a 1.1% surcharge on domestic purchases.
+Travel credit must be used within 12 months of issue.""",
 ]
