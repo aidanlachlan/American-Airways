@@ -4,8 +4,8 @@ A customer-support bot that answers from a private FAQ instead of from what the 
 
 One server, two front ends over the same pipeline:
 
-- **`/` is a custom airline website** (plain HTML, CSS and JS, no build step). Its hero pairs a drawn jet in the airline's own livery with a departure board of popular questions that opens the chat, with a boarding-pass booking form, a Fares comparison table, a Help directory and a floating **Ask Amelia** chat widget. Retrieved sources appear as baggage tags. Under every answer, **How I answered** expands to show the retrieved FAQ entries with similarity scores, the exact prompt, and an on-demand **Compare without retrieval** that shows the same model guessing.
-- **`/gradio` is the Gradio version**, with Help center, Home and How it works tabs and an "Under the hood" panel.
+- **`/` is a custom faux airline website** (plain HTML, CSS and JS, no build step). Its hero pairs a drawn jet with a departure board of popular questions that opens the chat, with a boarding-pass booking form, a Fares comparison table, a Help directory and a floating **Ask Amelia** chat widget. Retrieved sources appear as baggage tags. Under every answer, **How I answered** expands to show the retrieved FAQ entries with similarity scores, the exact prompt, and an on-demand **Compare without retrieval** that shows the same model guessing.
+- **`/gradio` is the barebones Gradio version**, with Help center, Home and How it works tabs and an "Under the hood" panel.
 
 ## Screenshots
 
